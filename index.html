@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For You, Nur Hidayah</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fbf4ee;--pink:#f4d9df;--rose:#c58795;--lav:#ddd2ef;--ink:#5b3f4a;--soft:#8a6d77;--serif:"Cormorant Garamond","Playfair Display",Georgia,serif;--sans:"Nunito","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{min-height:100vh;font-family:var(--sans);color:var(--ink);line-height:1.8;overflow-x:hidden;background:linear-gradient(160deg,#fff8f3 0%,#f8e3e8 55%,#e9e0f4 100%);background-attachment:fixed;opacity:0;transition:opacity .7s ease}
+body.on{opacity:1}body.out{opacity:0}
+body::before,body::after{content:"";position:fixed;width:46vmax;height:46vmax;border-radius:50%;filter:blur(70px);opacity:.5;pointer-events:none;z-index:0;animation:glow 14s ease-in-out infinite alternate}
+body::before{background:#f9cdd7;top:-20vmax;left:-15vmax}body::after{background:#d9cdee;bottom:-22vmax;right:-15vmax;animation-delay:-6s}
+@keyframes glow{to{transform:translate(4vmax,3vmax) scale(1.1)}}
+main{position:relative;z-index:2;max-width:860px;margin:0 auto;padding:64px 22px 90px;text-align:center}
+.fx{position:fixed;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+.star{position:absolute;width:5px;height:5px;background:#fff;border-radius:50%;box-shadow:0 0 8px 2px #fff,0 0 14px #f1c3cd;animation:tw 3.5s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.15;transform:scale(.6)}50%{opacity:1;transform:scale(1.2)}}
+.heart{position:absolute;bottom:-30px;color:var(--rose);opacity:0;animation:up linear infinite}
+@keyframes up{10%{opacity:.5}90%{opacity:.3}100%{transform:translateY(-110vh) translateX(30px) rotate(20deg);opacity:0}}
+.petal{position:absolute;top:-30px;width:12px;height:16px;background:linear-gradient(135deg,#f9d0da,#e6a8b8);border-radius:80% 0 80% 0;opacity:.75;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(112vh) translateX(60px) rotate(360deg)}}
+.small{font-size:.8rem;letter-spacing:.28em;text-transform:uppercase;color:var(--rose)}
+h1,h2{font-family:var(--serif);font-weight:500;line-height:1.15}
+h1{font-size:clamp(2.3rem,7vw,3.8rem);margin:10px 0}
+.name{font-family:var(--serif);font-size:clamp(2.6rem,10vw,5.4rem);letter-spacing:.14em;font-weight:600;background:linear-gradient(90deg,#b9707f,#d9a1ae,#a995cf);-webkit-background-clip:text;background-clip:text;color:transparent;margin:6px 0 18px}
+.lead{max-width:560px;margin:0 auto 28px;color:var(--soft);font-size:1.05rem}
+.ornament{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--rose);margin:14px 0}
+.ornament::before,.ornament::after{content:"";width:70px;height:1px;background:linear-gradient(90deg,transparent,var(--rose))}.ornament::after{transform:scaleX(-1)}
+.glass{background:rgba(255,255,255,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.8);border-radius:22px;box-shadow:0 12px 40px rgba(197,135,149,.18)}
+.photo{position:relative;border-radius:20px;overflow:hidden;background:linear-gradient(135deg,#f6d3dc,#e0d4f1);box-shadow:0 14px 34px rgba(160,100,120,.25);border:6px solid #fff;animation:bob 6s ease-in-out infinite}
+.photo img{display:block;width:100%;height:100%;object-fit:cover}
+.photo.ph::after{content:"Klik ikon kamera untuk upload foto";pointer-events:none;text-align:center;position:absolute;inset:0;display:grid;place-items:center;font-size:.8rem;color:var(--soft);padding:10px}
+.photo::before{content:"♥";position:absolute;top:8px;right:10px;color:#fff;text-shadow:0 0 6px var(--rose);z-index:2;font-size:.9rem}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.hero-photo{width:200px;height:250px;margin:6px auto 28px}
+.btn{display:inline-block;font:600 .95rem var(--sans);color:#fff;background:linear-gradient(135deg,#d99aaa,#b88ccf);border:0;border-radius:999px;padding:14px 34px;cursor:pointer;text-decoration:none;box-shadow:0 8px 22px rgba(185,112,127,.35);transition:transform .3s,box-shadow .3s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(185,112,127,.45)}
+.cur::after{content:"|";margin-left:2px;color:var(--rose);animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.rv{opacity:0;transform:translateY(22px);transition:opacity 1s,transform 1s}.rv.in{opacity:1;transform:none}
+.letter{padding:36px 30px;text-align:left;margin:26px 0 40px;font-size:1.05rem}
+.letter p{margin-bottom:1em;min-height:1.8em}
+.letter .to{font-family:var(--serif);font-size:1.5rem;color:var(--rose)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:26px;margin:30px 0 46px}
+.card{padding:12px 12px 16px;background:#fff;border-radius:18px;box-shadow:0 10px 28px rgba(160,100,120,.18)}
+.card:nth-child(odd){transform:rotate(-2deg)}.card:nth-child(even){transform:rotate(2deg)}
+.card .photo{height:210px;border-width:0;box-shadow:none;animation:none}
+.card p{font-family:var(--serif);font-style:italic;font-size:1.1rem;margin-top:10px;color:var(--soft)}
+.wish p{margin:0 auto 18px;max-width:600px}
+.wish .en{font-family:var(--serif);font-style:italic;font-size:1.5rem;color:var(--rose)}
+.foot{margin:30px 0 24px;color:var(--soft);font-size:.9rem}
+#mus{position:fixed;right:16px;bottom:16px;z-index:9;width:48px;height:48px;border-radius:50%;border:1px solid #fff;background:rgba(255,255,255,.7);backdrop-filter:blur(8px);color:var(--rose);font-size:1.2rem;cursor:pointer;box-shadow:0 6px 18px rgba(185,112,127,.3);transition:transform .3s}
+#mus:hover{transform:scale(1.1)}#mus.p{animation:spin 6s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:600px){main{padding-top:48px}.letter{padding:26px 20px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.up,#upm{position:absolute;left:8px;bottom:8px;z-index:3;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.88);display:grid;place-items:center;cursor:pointer;font-size:1rem;color:var(--rose);box-shadow:0 4px 12px rgba(185,112,127,.3);transition:transform .3s}
+.up:hover,#upm:hover{transform:scale(1.12)}
+#upm{position:fixed;left:auto;right:72px;bottom:22px;z-index:9;border:1px solid #fff;width:40px;height:40px;font-size:1.1rem}
+</style>
+</head>
+<body>
+<main>
+<p class="small">A Little Message For Someone Special</p>
+<h1>For You,</h1>
+<div class="name">NUR HIDAYAH</div>
+<div class="ornament">&#10022;</div>
+<div class="photo hero-photo" data-k="foto1"><img src="images/foto1.jpg" alt="Foto Nur Hidayah"></div>
+<div id="typed"><p class="lead" data-type="30">Tidak semua hal istimewa harus dirayakan dengan sesuatu yang besar. Terkadang, sebuah pesan sederhana sudah cukup untuk menunjukkan bahwa seseorang begitu berarti.</p></div>
+<a class="btn" href="pesan.html" data-go>Open Your Message</a>
+</main>
+<audio id="audio" loop preload="none" src="music/musik.mp3"></audio>
+<button id="mus" aria-label="Putar atau jeda musik">&#9835;</button>
+<script>
+(function(){
+var d=document,b=d.body,$=function(s,r){return[].slice.call((r||d).querySelectorAll(s))};
+function mk(c,p,fn){var e=d.createElement("span");e.className=c;fn(e);p.appendChild(e)}
+var fx=d.createElement("div");fx.className="fx";b.appendChild(fx);
+for(var i=0;i<22;i++)mk("star",fx,function(e){e.style.cssText="left:"+Math.random()*100+"%;top:"+Math.random()*100+"%;animation-delay:"+Math.random()*4+"s;animation-duration:"+(3+Math.random()*3)+"s"});
+for(i=0;i<(b.dataset.petals?0:7);i++)mk("heart",fx,function(e){e.textContent="\u2665";e.style.cssText="left:"+Math.random()*100+"%;font-size:"+(10+Math.random()*8)+"px;animation-duration:"+(16+Math.random()*12)+"s;animation-delay:"+Math.random()*14+"s"});
+for(i=0;i<(b.dataset.petals?14:0);i++)mk("petal",fx,function(e){e.style.cssText="left:"+Math.random()*100+"%;animation-duration:"+(12+Math.random()*10)+"s;animation-delay:"+Math.random()*12+"s"});
+if(b.dataset.petals)for(i=0;i<5;i++)mk("heart",fx,function(e){e.textContent="\u2665";e.style.cssText="left:"+Math.random()*100+"%;font-size:12px;animation-duration:"+(18+Math.random()*10)+"s;animation-delay:"+Math.random()*12+"s"});
+var DB=null;
+function db(){return new Promise(function(ok,no){if(DB)return ok(DB);try{var r=indexedDB.open("nh-site",1);r.onupgradeneeded=function(){r.result.createObjectStore("f")};r.onsuccess=function(){DB=r.result;ok(DB)};r.onerror=no}catch(e){no(e)}})}
+function put(k,v){db().then(function(x){x.transaction("f","readwrite").objectStore("f").put(v,k)}).catch(function(){})}
+function get(k){return db().then(function(x){return new Promise(function(ok){var r=x.transaction("f").objectStore("f").get(k);r.onsuccess=function(){ok(r.result)};r.onerror=function(){ok()}})}).catch(function(){})}
+$(".photo img").forEach(function(im){var f=function(){im.parentNode.classList.add("ph");im.style.display="none"};im.addEventListener("error",f);if(im.complete&&!im.naturalWidth)f()});
+function setImg(p,blob){var im=$("img",p)[0];im.style.display="";im.src=URL.createObjectURL(blob);p.classList.remove("ph")}
+$(".photo[data-k]").forEach(function(p){get(p.dataset.k).then(function(v){if(v)setImg(p,v)});var l=d.createElement("label");l.className="up";l.title="Upload foto";l.innerHTML='&#128247;<input type="file" accept="image/*" hidden>';p.appendChild(l);l.querySelector("input").addEventListener("change",function(e){var f=e.target.files[0];if(f){setImg(p,f);put(p.dataset.k,f)}})});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.15});
+$(".rv").forEach(function(e){io.observe(e)});
+function type(el,t,sp,cb){var n=0;el.classList.add("cur");(function s(){if(el._skip)n=t.length;el.textContent=t.slice(0,++n);if(n<t.length)setTimeout(s,sp);else{el.classList.remove("cur");cb&&cb()}})()}
+var q=$("[data-type]"),box=$("#typed")[0];
+if(q.length){var texts=q.map(function(e){var t=e.textContent;e.textContent="";return t});
+if(box)box.addEventListener("click",function(){q.forEach(function(e){e._skip=1})});
+(function go(k){if(k>=q.length)return;setTimeout(function(){type(q[k],texts[k],+q[k].dataset.type||28,function(){go(k+1)})},k?500:900)})(0)}
+$("[data-go]").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();b.classList.remove("on");b.classList.add("out");setTimeout(function(){location.href=a.getAttribute("href")},600)})});
+var mus=$("#mus")[0],au=$("#audio")[0];
+if(mus&&au){au.volume=.25;
+function on(){mus.classList.add("p");mus.textContent="\u275A\u275A"}function off(){mus.classList.remove("p");mus.textContent="\u266B"}
+function play(){au.play().then(on).catch(function(){alert("Belum ada musik. Klik tombol \u21E7 untuk upload musik.")})}
+get("music").then(function(v){if(v)au.src=URL.createObjectURL(v)});
+var u=d.createElement("label");u.id="upm";u.title="Upload musik";u.innerHTML='\u21E7<input type="file" accept="audio/*" hidden>';b.appendChild(u);
+u.querySelector("input").addEventListener("change",function(e){var f=e.target.files[0];if(f){au.src=URL.createObjectURL(f);put("music",f);play()}});
+mus.addEventListener("click",function(){if(au.paused)play();else{au.pause();off()}})}
+requestAnimationFrame(function(){b.classList.add("on")});
+window.addEventListener("pageshow",function(e){if(e.persisted){b.classList.remove("out");b.classList.add("on")}});
+})();
+</script>
+</body>
+</html>
